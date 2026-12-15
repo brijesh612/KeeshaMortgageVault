@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Keesha Mortgage Vault (KMV){% endblock %}</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Header & Navigation (Navy #1B365D & Gold #C5A059) -->
+     <nav class="bg-[#1B365D] text-white px-6 py-4 shadow-md">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
+            <a href="{% url 'home' %}" class="text-xl font-bold tracking-wide">Keesha<span class="text-[#C5A059]"> Mortgage Vault</span></a>
+
+            <div class="space-x-6 text-sm font-medium">
+                <a href="{% url 'home' %}" class="hover:text-[#C5A059]">Home</a>
+                <a href="{% url 'about' %}" class="hover:text-[#C5A059]">About & CeMap</a>
+                <a href="{% url 'health_check' %}" class="text-xs border border-[#C5A059] text-[#C5A059] px-3 py-1.5 rounded hover:bg-[#C5A059] hover:text-[#1B365D]">API Health</a>
+            </div>
+        </div>
+     </nav>
+     
+     <!-- Main Content -->
+      <main class="flex-1">
+        {% block content %}{% endblock %}
+      </main>
+
+      <!-- Statutory FCA Disclaimer Footer -->
+       <footer class="bg-[#1B365D] text-slate-200 text-xs py-6 px-6 mt-12 border-t-4 border-[#C5A059]">
+        <div class="max-w-6xl mx-auto space-y-2 text-center sm:text-left">
+            <p class="font-bold text-[#C5A059] uppercase tracking-wider">Your home may be repossessed if you do not keep up repayments on your mortgage.</p>
+            <p class="text-slate-300">Keesha Mortgage Vault (KMV) • Croydon, UK • Authorised & Regulated by the Financial Conduct Authority (FCA).</p>
+            <p class="text-slate-400">&copy; 2026 Keesha Mortgage Vault. All rights reserved.</p>
+        </div>
+       </footer>
+</body>
+</html>
