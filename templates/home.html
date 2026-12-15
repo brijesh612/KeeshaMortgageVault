@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block title %}Home - Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+
+<!-- hero banner -->
+<header class="bg-[#1B365D] text-white py-16 px-4 text-center border-t border-slate-700">
+    <div class="max-w-4xl mx-auto">
+        <span class="text-xs uppercase tracking-widest text-[#C5A059] font-semibold">CeMAP Qualified Independent Advice</span>
+        <h1 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Clear UK Mortgage Pathways</h1>
+        <p class="text-slate-300 text-sm md:text-base mb-8">Tailored mortgage solutions across the UK with transparent rates and dedicated broker guidance.</p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#services" class="bg-[#C5A059] text-[#1B365D] font-bold px-6 py-3 rounded shadow hover:opacity-90">Book Free Consultation</a>
+            <a href="#comparison" class="border border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-[#1B365D]">Download Free Guide</a>
+        </div>
+    </div>
+</header>
+
+<!-- Mortgage Service Cards (FTB, Remortgage, BTL, Protection) -->
+ <section id="services" class="max-w-6xl mx-auto py-12 px-4">
+    <h2 class="text-2xl font-bold text-[#1B365D] text-center mb-8">Our Mortgage Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5">
+        {% for s in services %}
+            <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-[#C5A059]">
+                <h3 class="font-bold text-lg text-[#1B365D] mb-2">{{ s.title }}</h3>
+                <p class="text-sm text-slate-600">{{ s.desc }}</p>
+            </div>
+        {% endfor %}
+    </div>
+ </section>
+
+ <!-- Why Choose Independent Broker Comparison Table -->
+  <section id="comparison" class="max-w-5xl mx-auto py-8 px-4">
+    <h2 class="text-2xl font-bold text-[#1B365D] text-center mb-6">Why Choose an Independent Broker?</h2>
+    <div class="overflow-x-auto bg-white rounded-lg shadow-sm border">
+        <table class="w-full text-left text-sm">
+            <thead class="bg-[#1B365D] text-white">
+                <tr>
+                    <th class="p-4">Feature</th>
+                    <th class="p-4 text-[#C5A059]">Keesha Mortgage Vault (Independent)</th>
+                    <th class="p-4">Single High-Street Bank</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y">
+                <tr>
+                    <td class="p-4 font-medium">Lender Access</td>
+                    <td class="p-4 text-emerald-700 font-semibold">Whole-of-Market (90+ UK Lenders)</td>
+                    <td class="p-4 text-slate-500">Own bank products only</td>
+                </tr>
+                <tr>
+                    <td class="p-4 font-medium">CeMAP Qualified Advice</td>
+                    <td class="p-4 text-emerald-700 font-semibold">Dedicated 1-to-1 Broker</td>
+                    <td class="p-4 text-slate-500">Standard call-centre queue</td>
+                </tr>
+                <tr>
+                    <td class="p-4 font-medium">Complex / Self-Employed Cases</td>
+                    <td class="p-4 text-emerald-700 font-semibold">Specialist Underwriting Support</td>
+                    <td class="p-4 text-slate-500">Automated rejection risk</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+  </section>
+
+  <!-- Client Testimonials -->
+   <section class="max-w-6xl mx-auto py-10 px-4">
+    <h2 class="text-2xl font-bold text-[#1B365D] text-center mb-6">Client Testimonials</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm border">
+            <p class="text-sm italic text-slate-600">"Keesha made our First-Time Buyer journey in Croydon completely stress-free and secured a great fixed rate."</p>
+            <p class="text-xs font-bold text-[#1B365D] mt-3">— James & Priya M., London</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border">
+            <p class="text-sm italic text-slate-600">"Clear, honest remortgage guidance with zero jargon. Saved us over £240 a month!"</p>
+            <p class="text-xs font-bold text-[#1B365D] mt-3">— Daniel R., Surrey</p>
+        </div>
+    </div>
+   </section>
+{% endblock %}
