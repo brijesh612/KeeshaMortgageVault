@@ -22,11 +22,15 @@ from django.conf.urls.static import static
 import public_site
 from public_site.views import home
 from django.urls import path, include
+from public_site.views import home, about, contact
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',home, name='home'),
     path('accounts/',include('accounts.urls')),
+    path('about/', about, name='about'),
+    path('contact/', contact, name='contact'),
+    path('accounts/', include('accounts.urls')),
 ]
 
 if settings.DEBUG:

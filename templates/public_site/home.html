@@ -1,96 +1,62 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Keesha Mortgage Vault</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
-    body { background: #f4f7fb; color: #333; }
-    nav {
-      background: #1e3c72;
-      color: #fff;
-      padding: 16px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    nav h2 { font-size: 20px; }
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      margin-left: 15px;
-      padding: 8px 16px;
-      border-radius: 5px;
-      font-weight: 600;
-    }
-    .btn-login { border: 1px solid #fff; }
-    .btn-register { background: #fff; color: #1e3c72 !important; }
-    .hero {
-      text-align: center;
-      padding: 90px 20px;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-      color: #fff;
-    }
-    .hero h1 { font-size: 36px; margin-bottom: 15px; }
-    .hero p { font-size: 16px; max-width: 600px; margin: 0 auto 30px; opacity: 0.9; }
-    .hero a {
-      display: inline-block;
-      background: #fff;
-      color: #1e3c72;
-      padding: 12px 28px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      margin: 0 8px;
-    }
-    .features {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      padding: 50px 20px;
-      flex-wrap: wrap;
-    }
-    .card {
-      background: #fff;
-      padding: 25px;
-      border-radius: 10px;
-      width: 260px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-      text-align: center;
-    }
-    .card h3 { color: #1e3c72; margin-bottom: 8px; }
-  </style>
-</head>
-<body>
-  <nav>
-    <h2>Keesha Mortgage Vault</h2>
-    <div>
-      <a href="{% url 'login' %}" class="btn-login">Login</a>
-      <a href="{% url 'register' %}" class="btn-register">Register</a>
-    </div>
-  </nav>
+{% extends 'public_site/base.html' %}
 
-  <section class="hero">
-    <h1>Smart & Secure Mortgage Management</h1>
-    <p>Explore mortgage options, book consultations, and securely manage your documents in one place.</p>
-    <a href="{% url 'register' %}">Get Started</a>
-    <a href="{% url 'login' %}" style="background:transparent; color:#fff; border:1px solid #fff;">Customer Login</a>
-  </section>
+{% block content %}
+<style>
+  .hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #fff;
+  }
+  .hero h1 { font-size: 36px; margin-bottom: 15px; }
+  .hero p { font-size: 16px; max-width: 600px; margin: 0 auto 30px; opacity: 0.9; }
+  .hero a {
+    display: inline-block;
+    background: #fff;
+    color: #1e3c72;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 8px;
+  }
+  .features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+  }
+  .card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 260px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+  .card h3 { color: #1e3c72; margin-bottom: 8px; }
+</style>
 
-  <section class="features">
-    <div class="card">
-      <h3>Mortgage Options</h3>
-      <p>Compare flexible home loan plans and calculate your monthly payments.</p>
-    </div>
-    <div class="card">
-      <h3>Book Consultation</h3>
-      <p>Schedule one-on-one sessions with our experienced mortgage advisors.</p>
-    </div>
-    <div class="card">
-      <h3>Document Vault</h3>
-      <p>Securely upload and track all your loan verification documents.</p>
-    </div>
-  </section>
-</body>
-</html>
+<section class="hero">
+  <h1>Smart & Secure Mortgage Management</h1>
+  <p>Explore mortgage options, book consultations, and securely manage your documents in one place.</p>
+  <a href="{% url 'register' %}">Get Started</a>
+  <a href="{% url 'login' %}" style="background:transparent; color:#fff; border:1px solid #fff;">Customer Login</a>
+</section>
+
+<section class="features">
+  <div class="card">
+    <h3>Mortgage Options</h3>
+    <p>Compare flexible home loan plans and calculate your monthly payments.</p>
+  </div>
+  <div class="card">
+    <h3>Book Consultation</h3>
+    <p>Schedule one-on-one sessions with our experienced mortgage advisors.</p>
+  </div>
+  <div class="card">
+    <h3>Document Vault</h3>
+    <p>Securely upload and track all your loan verification documents.</p>
+  </div>
+</section>
+{% endblock %}
