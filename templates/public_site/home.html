@@ -1,62 +1,152 @@
 {% extends 'public_site/base.html' %}
+{% block title %}Home | Keesha Mortgage Vault{% endblock %}
 
 {% block content %}
-<style>
-  .hero {
-    text-align: center;
-    padding: 90px 20px;
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-    color: #fff;
-  }
-  .hero h1 { font-size: 36px; margin-bottom: 15px; }
-  .hero p { font-size: 16px; max-width: 600px; margin: 0 auto 30px; opacity: 0.9; }
-  .hero a {
-    display: inline-block;
-    background: #fff;
-    color: #1e3c72;
-    padding: 12px 28px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    margin: 0 8px;
-  }
-  .features {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    padding: 50px 20px;
-    flex-wrap: wrap;
-  }
-  .card {
-    background: #fff;
-    padding: 25px;
-    border-radius: 10px;
-    width: 260px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    text-align: center;
-  }
-  .card h3 { color: #1e3c72; margin-bottom: 8px; }
-</style>
-
+<!-- Hero Banner Section -->
 <section class="hero">
-  <h1>Smart & Secure Mortgage Management</h1>
-  <p>Explore mortgage options, book consultations, and securely manage your documents in one place.</p>
-  <a href="{% url 'register' %}">Get Started</a>
-  <a href="{% url 'login' %}" style="background:transparent; color:#fff; border:1px solid #fff;">Customer Login</a>
+  <div class="container">
+    <h1>Smart & Secure Mortgage Management</h1>
+    <p>Keesha Mortgage Vault helps you compare mortgage options, estimate affordability, book expert advisory consultations, and safely manage your documents in one place.</p>
+    <a href="{% url 'mortgage_options' %}" class="hero-btn hero-btn-primary">Explore Mortgage Options</a>
+    <a href="{% url 'book_consultation' %}" class="hero-btn hero-btn-outline">Book a Consultation</a>
+  </div>
 </section>
 
-<section class="features">
-  <div class="card">
-    <h3>Mortgage Options</h3>
-    <p>Compare flexible home loan plans and calculate your monthly payments.</p>
+<!-- Core Services Section (4 Cards) -->
+<section class="container my-5">
+  <div class="text-center mb-4">
+    <h2 class="fw-bold" style="color: #1e3c72;">Our Core Services</h2>
+    <p class="text-muted">Everything you need to plan, apply, and manage your home loan smoothly.</p>
   </div>
-  <div class="card">
-    <h3>Book Consultation</h3>
-    <p>Schedule one-on-one sessions with our experienced mortgage advisors.</p>
+
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-3">
+      <div class="feature-card">
+        <h3>Mortgage Options</h3>
+        <p>Compare flexible home loan plans designed for different budgets and goals.</p>
+        <a href="{% url 'mortgage_options' %}" class="btn btn-sm btn-outline-primary">View Options</a>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="feature-card">
+        <h3>Affordability Calculator</h3>
+        <p>Estimate your monthly EMI and understand what you can comfortably borrow.</p>
+        <a href="{% url 'calculator' %}" class="btn btn-sm btn-outline-primary">Estimate Now</a>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="feature-card">
+        <h3>Book a Consultation</h3>
+        <p>Schedule one-on-one advisory support with our experienced mortgage team.</p>
+        <a href="{% url 'book_consultation' %}" class="btn btn-sm btn-outline-primary">Book Now</a>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="feature-card">
+        <h3>Contact Team</h3>
+        <p>Have questions about loans or documents? Reach out to our support team.</p>
+        <a href="{% url 'contact' %}" class="btn btn-sm btn-outline-primary">Contact Us</a>
+      </div>
+    </div>
   </div>
-  <div class="card">
-    <h3>Document Vault</h3>
-    <p>Securely upload and track all your loan verification documents.</p>
+</section>
+
+<!-- How It Works Section (4 Simple Steps) -->
+<section class="bg-white py-5 border-top border-bottom">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold" style="color: #1e3c72;">How It Works</h2>
+      <p class="text-muted">Get started with your home loan journey in four simple steps.</p>
+    </div>
+
+    <div class="row g-4 text-center">
+      <div class="col-md-3">
+        <div class="p-3 h-100">
+          <div class="fw-bold fs-4 text-primary mb-2">01</div>
+          <h5 class="fw-semibold">Compare Plans</h5>
+          <p class="small text-muted mb-0">Explore fixed-rate, adjustable-rate, and first-time homebuyer options.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-3 h-100">
+          <div class="fw-bold fs-4 text-primary mb-2">02</div>
+          <h5 class="fw-semibold">Estimate EMI</h5>
+          <p class="small text-muted mb-0">Use the affordability calculator to plan your monthly budget clearly.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-3 h-100">
+          <div class="fw-bold fs-4 text-primary mb-2">03</div>
+          <h5 class="fw-semibold">Speak to an Advisor</h5>
+          <p class="small text-muted mb-0">Book a consultation slot to review eligibility and loan terms.</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-3 h-100">
+          <div class="fw-bold fs-4 text-primary mb-2">04</div>
+          <h5 class="fw-semibold">Upload Documents</h5>
+          <p class="small text-muted mb-0">Store and track your verification files inside the Customer Dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="container my-5">
+  <div class="page-card">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3" style="color: #1e3c72;">Why Choose Keesha Mortgage Vault?</h2>
+        <p class="text-muted">We bring loan comparison, EMI planning, expert guidance, and document storage together in one clean portal so you don't have to juggle emails or paperwork.</p>
+        <ul class="text-dark ps-3 lh-lg mb-0">
+          <li>Transparent loan plans with clear comparisons</li>
+          <li>Instant monthly EMI and interest estimation</li>
+          <li>One-on-one advisory support for every stage</li>
+          <li>Role-based customer and staff dashboard access</li>
+        </ul>
+      </div>
+
+      <!-- Highlight Numbers / Key Benefits -->
+      <div class="col-md-6">
+        <div class="row g-3 text-center">
+          <div class="col-6">
+            <div class="p-4 bg-light rounded border-top border-4 border-primary">
+              <h4 class="fw-bold text-primary mb-1">3+ Plans</h4>
+              <small class="text-muted">Flexible Loan Types</small>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-4 bg-light rounded border-top border-4 border-primary">
+              <h4 class="fw-bold text-primary mb-1">Instant</h4>
+              <small class="text-muted">EMI Calculator</small>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-4 bg-light rounded border-top border-4 border-primary">
+              <h4 class="fw-bold text-primary mb-1">Secure</h4>
+              <small class="text-muted">Document Vault</small>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-4 bg-light rounded border-top border-4 border-primary">
+              <h4 class="fw-bold text-primary mb-1">1-on-1</h4>
+              <small class="text-muted">Expert Advisory</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bottom Call to Action Banner -->
+<section class="container mb-5">
+  <div class="p-5 text-center text-white rounded" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">
+    <h2 class="fw-bold mb-2">Ready to Start Your Home Loan Journey?</h2>
+    <p class="mb-4 opacity-90">Create a free customer account or book a consultation with our team today.</p>
+    <a href="{% url 'register' %}" class="hero-btn hero-btn-primary">Create Account</a>
+    <a href="{% url 'contact' %}" class="hero-btn hero-btn-outline">Contact Support</a>
   </div>
 </section>
 {% endblock %}

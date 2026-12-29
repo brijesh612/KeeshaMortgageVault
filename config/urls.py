@@ -22,7 +22,7 @@ from django.conf.urls.static import static
 import public_site
 from public_site.views import home
 from django.urls import path, include
-from public_site.views import home, about, contact
+from public_site.views import home, about, contact, mortgage_options, calculator, book_consultation
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -31,6 +31,9 @@ urlpatterns = [
     path('about/', about, name='about'),
     path('contact/', contact, name='contact'),
     path('accounts/', include('accounts.urls')),
+    path('mortgage-options/', mortgage_options, name='mortgage_options'),
+    path('calculator/', calculator, name='calculator'),
+    path('book-consultation/', book_consultation, name='book_consultation'),
 ]
 
 if settings.DEBUG:

@@ -1,0 +1,97 @@
+{% extends 'public_site/base.html' %}
+{% block title %}Mortgage Options | Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+  <div class="page-card">
+    <h1>Mortgage Options</h1>
+    <p class="mt-2 mb-4">Compare our home loan plans and choose the option that best fits your budget, timeline, and long-term financial goals.</p>
+
+    <!-- Main Mortgage Plan Cards (3 columns) -->
+    <div class="row g-4">
+      <!-- Fixed-Rate Plan -->
+      <div class="col-md-4">
+        <div class="p-4 bg-light rounded border-top border-4 border-primary h-100 d-flex flex-column">
+          <h4 class="text-primary fw-bold">Fixed-Rate Mortgage</h4>
+          <p class="text-muted small mb-3">Predictable monthly payments with an interest rate that stays the same throughout your loan tenure.</p>
+          <ul class="small text-dark mb-4 ps-3">
+            <li>Indicative Rate: ~8.5% – 9.2% p.a.</li>
+            <li>Tenure: 10 to 30 Years</li>
+            <li>Best for: Long-term stability</li>
+          </ul>
+          <a href="{% url 'calculator' %}" class="btn btn-outline-primary btn-sm mt-auto">Calculate EMI</a>
+        </div>
+      </div>
+
+      <!-- Adjustable-Rate Plan -->
+      <div class="col-md-4">
+        <div class="p-4 bg-light rounded border-top border-4 border-success h-100 d-flex flex-column">
+          <h4 class="text-success fw-bold">Adjustable-Rate Mortgage</h4>
+          <p class="text-muted small mb-3">Starts with a lower initial rate that adjusts periodically based on market benchmark rates.</p>
+          <ul class="small text-dark mb-4 ps-3">
+            <li>Indicative Rate: ~8.1% – 8.8% p.a.</li>
+            <li>Tenure: 10 to 25 Years</li>
+            <li>Best for: Short-to-medium term buyers</li>
+          </ul>
+          <a href="{% url 'calculator' %}" class="btn btn-outline-success btn-sm mt-auto">Calculate EMI</a>
+        </div>
+      </div>
+
+      <!-- First-Time Homebuyer Plan -->
+      <div class="col-md-4">
+        <div class="p-4 bg-light rounded border-top border-4 border-warning h-100 d-flex flex-column">
+          <h4 class="text-dark fw-bold">First-Time Homebuyer</h4>
+          <p class="text-muted small mb-3">Designed for new buyers with lower down payment support and step-by-step advisory guidance.</p>
+          <ul class="small text-dark mb-4 ps-3">
+            <li>Indicative Rate: ~8.3% – 9.0% p.a.</li>
+            <li>Tenure: 15 to 30 Years</li>
+            <li>Best for: First property purchase</li>
+          </ul>
+          <a href="{% url 'book_consultation' %}" class="btn btn-outline-dark btn-sm mt-auto">Book Advisory</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plan Comparison Table -->
+    <div class="mt-5">
+      <h4 class="text-primary fw-semibold mb-3">Quick Plan Comparison</h4>
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle text-center mb-0">
+          <thead class="table-light">
+            <tr>
+              <th>Plan Type</th>
+              <th>Interest Type</th>
+              <th>Down Payment</th>
+              <th>Max Tenure</th>
+              <th>Advisory Support</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-semibold">Fixed-Rate</td>
+              <td>Stable / Fixed</td>
+              <td>Typically 20%</td>
+              <td>30 Years</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Adjustable-Rate</td>
+              <td>Floating / Market-linked</td>
+              <td>Typically 15% – 20%</td>
+              <td>25 Years</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">First-Time Buyer</td>
+              <td>Fixed or Floating</td>
+              <td>Flexible (10% – 20%)</td>
+              <td>30 Years</td>
+              <td>Priority Guidance</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

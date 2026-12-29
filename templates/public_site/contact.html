@@ -2,13 +2,42 @@
 {% block title %}Contact | Keesha Mortgage Vault{% endblock %}
 
 {% block content %}
-<div class="container">
+<div class="container my-5">
   <div class="page-card">
     <h1>Contact Us</h1>
-    <p>Have questions about home loans or consultations? Reach out to our support team.</p>
-    <p><strong>Email:</strong> support@keeshamortgage.com</p>
-    <p><strong>Phone:</strong> +91 98765 43210</p>
-    <p><strong>Hours:</strong> Monday – Saturday, 9:30 AM – 6:30 PM</p>
+    <p class="mt-2 mb-4">Have questions about home loans, affordability, or consultations? Reach out to our support team.</p>
+
+    <div class="row g-4">
+      <!-- Contact Details -->
+      <div class="col-md-5">
+        <div class="p-4 bg-light rounded border-start border-4 border-primary h-100">
+          <h5 class="text-primary fw-semibold mb-3">Get in Touch</h5>
+          <p class="mb-3"><strong>Email:</strong><br>support@keeshamortgage.com</p>
+          <p class="mb-3"><strong>Phone:</strong><br>+91 98765 43210</p>
+          <p class="mb-3"><strong>Working Hours:</strong><br>Monday – Saturday, 9:30 AM – 6:30 PM</p>
+          <p class="mb-0"><strong>Location:</strong><br>Ahmedabad, Gujarat</p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-7">
+        <form>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Email Address</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary px-4">Send Message</button>
+        </form>
+      </div>
+    </div>
   </div>
 </div>
 {% endblock %}

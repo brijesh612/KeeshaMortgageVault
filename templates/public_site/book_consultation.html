@@ -1,0 +1,83 @@
+{% extends 'public_site/base.html' %}
+{% block title %}Book a Consultation | Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+  <div class="page-card">
+    <h1>Book a Consultation</h1>
+    <p class="mt-2 mb-4">Schedule a one-on-one session with our mortgage advisors to review your loan eligibility, documents, and plan options.</p>
+
+    <div class="row g-4">
+      <!-- Left Side: Consultation Process Steps -->
+      <div class="col-md-5">
+        <div class="p-4 bg-light rounded border-start border-4 border-primary h-100">
+          <h5 class="text-primary fw-semibold mb-3">How It Works</h5>
+          <ol class="ps-3 small text-dark lh-lg mb-4">
+            <li>Fill out your preferred date, time, and mortgage goal.</li>
+            <li>Our advisor reviews your request and confirms the slot.</li>
+            <li>Discuss rates, eligibility, and required documents.</li>
+            <li>Track your next steps inside your Customer Dashboard.</li>
+          </ol>
+          <p class="small text-muted mb-0"><strong>Available:</strong> Mon – Sat, 9:30 AM – 6:30 PM<br><strong>Mode:</strong> Phone Call / Online Video / In-Office</p>
+        </div>
+      </div>
+
+      <!-- Right Side: Consultation Booking Form -->
+      <div class="col-md-7">
+        <form>
+          <div class="row g-3">
+            <!-- Contact Details -->
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+91 98765 43210">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Email Address</label>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+
+            <!-- Loan Type Dropdown -->
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Mortgage Type</label>
+              <select class="form-select">
+                <option selected>Fixed-Rate Mortgage</option>
+                <option>Adjustable-Rate Mortgage</option>
+                <option>First-Time Homebuyer</option>
+                <option>General Guidance</option>
+              </select>
+            </div>
+
+            <!-- Date & Time Selection -->
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Preferred Date</label>
+              <input type="date" class="form-control">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold">Preferred Time</label>
+              <select class="form-select">
+                <option selected>10:00 AM – 11:00 AM</option>
+                <option>12:00 PM – 01:00 PM</option>
+                <option>03:00 PM – 04:00 PM</option>
+                <option>05:00 PM – 06:00 PM</option>
+              </select>
+            </div>
+
+            <!-- Optional Notes & Submit Button -->
+            <div class="col-12">
+              <label class="form-label fw-semibold">Notes (Optional)</label>
+              <textarea class="form-control" rows="3" placeholder="Share any questions or preferred loan amount..."></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary px-4">Request Consultation</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
