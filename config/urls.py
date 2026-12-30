@@ -30,7 +30,6 @@ urlpatterns = [
     path('accounts/',include('accounts.urls')),
     path('about/', about, name='about'),
     path('contact/', contact, name='contact'),
-    path('accounts/', include('accounts.urls')),
     path('mortgage-options/', mortgage_options, name='mortgage_options'),
     path('calculator/', calculator, name='calculator'),
     path('book-consultation/', book_consultation, name='book_consultation'),
