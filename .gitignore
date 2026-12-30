@@ -1,6 +1,22 @@
-﻿venv/
-__pycache__/
-*.pyc
-db.sqlite3
-media/
+﻿# Virtual environment
+venv/
+.venv/
+
+# Environment variables
 .env
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+db.sqlite3
+
+# Media files (uploaded by users)
+media/
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
