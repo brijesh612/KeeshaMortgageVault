@@ -20,3 +20,8 @@ media/
 .vscode/
 .DS_Store
 Thumbs.db
+*.zip
+venv/
+.env
+db.sqlite3
+__pycache__/
